@@ -111,6 +111,31 @@ document.addEventListener("DOMContentLoaded", () => {
             updateAuthUI();
         }
   });
-  
 
+  //limpeza de PDF escolhido
+  const clearPdfBtn = document.getElementById('clearPdfBtn');
+
+if (clearPdfBtn) {
+  pdfInput.addEventListener('change', () => {
+    if (pdfInput.files && pdfInput.files.length > 0) {
+      clearPdfBtn.style.display = 'inline-flex';
+    } else {
+      clearPdfBtn.style.display = 'none';
+    }
+  });
+
+  
+  clearPdfBtn.addEventListener('click', (e) => {
+    e.preventDefault();
+    pdfInput.value = "";
+    pdfBox.textContent = "Insira o PDF";
+    clearPdfBtn.style.display = 'none';
+  });
+
+  if (!(pdfInput.files && pdfInput.files.length > 0)) {
+    clearPdfBtn.style.display = 'none';
+  } else {
+    clearPdfBtn.style.display = 'inline-flex';
+  }
+}
 });

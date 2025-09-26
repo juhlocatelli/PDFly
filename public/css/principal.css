@@ -188,7 +188,51 @@ ul li.item-menu a .icon > i {
   border-color: #133D5F;
   border-width: 3px;
   font-size: x-large;
+   position: relative;
     
+}
+
+.clear-btn.visible {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 8px; 
+  width: 34px;
+  height: 34px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  padding: 0;
+  font-size: 1rem;
+  margin-left: 10px;
+  transform: translateY(calc(-100% - 6px));
+  vertical-align: top; 
+}
+
+.clear-btn.visible .bi {
+  font-size: 1.2rem;
+  color: inherit; 
+}
+
+.clear-btn.visible:hover {
+  background: rgba(0,0,0,0.05);
+  border-radius: 6px;
+}
+
+.theme-dark .clear-btn.visible .bi,
+.theme-dark .clear-btn .bi {
+  color: #ffffff;
+}
+
+.theme-dark .clear-btn.visible:hover,
+.theme-dark .clear-btn:hover {
+  background: #1a1a1a; 
+  border-radius: 6px;
+}
+
+.theme-dark .clear-btn:focus {
+  outline: 2px solid #333333; 
+  outline-offset: 2px;
 }
 
 .pdf-search {
@@ -221,7 +265,6 @@ ul li.item-menu a .icon > i {
 .pdf-search i:hover {
   transform: translateY(-50%) scale(1.1);
 }
-
 
 .chat-container {
   width: 600px;
